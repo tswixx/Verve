@@ -1,0 +1,107 @@
+TESTING
+
+DEVICES/PLATFORM
+- iOS18, iOS26
+- iPhone, iPad
+
+GENERAL
+- Test brand new install
+- Test app upgrade
+- Try to open a photo that is stored in iCloud (network on & off). With no connection an error message should be shown.
+- Turn off location services, verify you can capture a photo, opening the editor works, image info (button in top right) loads without network
+- Change locale & language, verify and numbers show 1.0MB vs 1,0MB. Dates are formatted for region.
+- Without a subscription, verify locked filter flow works.
+- Background and foreground the app in various states, capture view, phto gallery, editor view.
+
+CAPTURING
+- Verify saving a photo to an album works, for various types RAW only, RAW+HEIC
+- Save Basic Processing (HDR off)
+- Save Basic Processing (HDR on)
+- Save SuperRAW (HDR off)
+- Save SuperRAW (HDR on)
+- Save SuperRAW, combinations of HEIC only, HEIC + RAW
+- Save ProRAW with all options
+- For each save verify in photos you have the original photo and the edited version
+- For each save verify the image has gps data
+- Take a photo in each orientation
+- Capture photos without a filter
+- Capture a photo with a filter
+- Capture a photo with a filter < 100%
+
+MANUAL MODE (PRIORITY EXPOSURE)
+- Lock only shutter speed, pan between bright and dark scenes, ISO (and aperture on variable aperture devices) should follow to keep exposure balanced
+- Lock only ISO, shutter should follow. Lock only aperture, shutter and ISO should follow
+- Lock two parameters (shutter+ISO, shutter+aperture, ISO+aperture), the remaining one should follow
+- With two or three locked, unlock one from the HUD, the others should stay locked
+- Unlocked values in the HUD update as the scene changes, opening that dial starts from the live value
+- iPhone 17 Pro and older have no native priority modes, the app meters itself (logs say "Manual exposure emulated"). Check the auto value settles without flickering or oscillating, in steady light and when panning bright/dark
+- Variable aperture devices should log "Manual exposure native"
+- Long shutter in ISO/aperture priority: preview may look darker than the captured photo
+- Captured photo exif matches the locked values (capture uses speed prioritization when anything is locked)
+- Fixed aperture lens and variable aperture device; switching lens resets the locks
+- iOS 18/26: priority modes are emulated, same behaviour as above
+- Repeat for Basic, RAW, ProRAW, SuperRAW
+
+EDITOR VIEW
+- Open RAW, HEIC, RAW+HEIC, veriy they open and you can edit
+- Open other files like TIFF, JPG, PNG, GIF verify editor is disabled.
+- Open a live photo, verify you can edit.
+- Open editor with non subscription, verify paywall is shown on tapping Done. If the user purchases a subscription verify the editor doesn't close, changes should be preserved.
+- Take a photo in each orientation portrait, landscape left ... verify they open in the correct orientation, after an edit the orientation should be preserved.
+- Change some values, exit without saving, the changes should not have been saved
+- Edit a photo from each orientation, verify orientation correct after editing
+- Verify exposure changes look the same in our editor window, and in the iOS photos app after editing. For example doesn't look overexposed in our view, but opening in iOS photo app does, should not happen.
+- Capture, edit a photo in our app, go into iOS photos edit the image then re-open in our app. Do for each type HEIC only, RAW+JPEG, DNG with edits.
+- Verify after editing we persist the exif metadata, captured by and gps position.
+- Test on 48MP ProRAW, does it crash the app, performance?
+
+CROP / ROTATE / STRAIGHTEN
+- Rotate button turns the photo 90° CCW; crop window and ratio label turn with it. Four taps lands back on the saved state and the cancel/save bar resolves to clean.
+- Rotate with a non-ORIGINAL ratio + pan/zoom applied, verify the framing is preserved through the turn.
+- Straighten dial: whole-degree ticks, tenths selectable, majors at -45/-22.5/0/+22.5/+45, haptics every 0.5°, heavy haptic at ±45, rigid haptic at 0.
+- While a finger is on the straighten dial the crop grid lines brighten (0.25 → 0.5 opacity, 0.2s fade both ways); they return to normal on release, including after a slider fling settles.
+- Straighten at any angle: no empty pixels inside the crop frame, ever (auto-zoom covers the corners like the iOS Photos app).
+- Zoom into a corner of a photo, then straighten: the content under the crop center stays anchored — the photo auto-zooms live while the dial moves (same rule as the drag) rather than sliding, and dialing back relaxes the zoom.
+- Drag off-center, then straighten: the scale updates during the dial, and the next drag continues smoothly (no snap to a new scale on touch).
+- Open a saved straightened crop: it renders exactly as saved (no re-resolve, no dirty bar) until you actually touch the dial or drag.
+- Dial to a large angle and back to 0: the original framing returns exactly (auto-zoom is elastic, no ratcheting zoom-in).
+- Pan and pinch while straightened: dragging follows the finger in screen space; past the bounds the drag auto-zooms like at 0° (see below).
+- Crop drag auto-zoom: at 1x, drag toward any edge — the photo zooms in just enough to keep the crop filled (no rubber band, no empty space) so off-center content can be centered in one drag.
+- Elastic across releases, like straighten: drag to a corner, release, then start a new drag back toward center — the zoom relaxes back down as you drag. Only a pinch sets an explicit zoom floor that dragging won't relax below.
+- Reopen a saved crop that has zoom: the first drag must not snap the zoom out. Zoom beyond the fill requirement becomes the pinch floor; fill-derived zoom stays elastic.
+- Floor inference case A: save a centered 45° straighten WITHOUT pinching, reopen, dial toward 0° — the zoom must relax back down (derived scale must not become a permanent floor).
+- Floor inference case B: pinch to 3x, tap ORIGINAL (also try when ORIGINAL is already selected), then pan — must stay at 1x, no jump back to 3x.
+- No fling in crop mode: the photo stops exactly where the finger lifts. Viewing mode (non-crop) still glides.
+- Crop drag hard-stops at the photo edge once zoom hits max (8x); dragging back responds immediately (no dead travel).
+- Drag indicator: while dragging, white crosses appear at every grid intersection (matching the active grid type — thirds/4x4/6x4/phi) as alignment anchors; fades out on release. 6x4 swaps columns/rows with orientation like the grid does.
+- Pinch mid-drag after the auto-zoom has kicked in: adding the second finger must not snap the zoom back; the pinch takes over (and owns the zoom floor from then on).
+- While two fingers are down there is NO auto-zoom: pinch alone controls scale, the two-finger drag just pans (clamped). Pinch+drag together should feel stable, not erratic. Lifting back to one finger resumes the auto-zoom rule smoothly.
+- Pinch out (zoom down) while offset near an edge: the photo re-centers as needed, still no empty space in the crop frame.
+- Aspect button: first tap shows the ratio picker, second tap resets the ratio to ORIGINAL and returns to the straighten slider (the angle is kept).
+- While the ratio picker is up the readout shows the angle dimmed; tapping it returns to the straighten slider without resetting anything.
+- Readout goes yellow only when the angle differs from saved; tapping resets the angle only (ratio/pan/zoom stay).
+- Cancel or a successful save returns the param selection to Exposure. A failed save stays on the current param with edits intact.
+- Save with rotation and/or straighten, reopen, verify it round-trips exactly. Do for HEIC only and RAW+HEIC (RAW re-applies edits on top of the RAW).
+- Rotate/straighten, save, then view + edit in iOS Photos, then re-open in our app (external-edit flow).
+- Known/intended: straightened saves have slightly lower pixel resolution (the sampled window shrinks to cover the rotation).
+- Known/accepted: older app versions opening a rotated/straightened edit render it without the rotation/straighten (state stays v3; keys are ignored by old decoders).
+- Rotate + straighten on 48MP ProRAW: dial responsiveness, memory.
+
+GALLERY
+- User gave full access to photos, should see all images
+- User gave limited permission (with > 0 photos selected), can see selected photos
+- User have limited permission (with 0 photos selected), see empty message
+- User denied access, should see the no access message and a button to settings.
+
+
+SAVE FLOW
+
+BASIC: HEIC ONLY
+- Save raw photo data from AVFoundation as the photo, then our filtered image as the edit
+
+SUPERRAW: HEIC ONLY
+- Save unfiltered image as original and filtered as edit
+
+SUPERRAW: HEIC + RAW
+- HEIC is the photo, RAW is the alternate
+- If there is every RAW data we always open that and re-apply the edits

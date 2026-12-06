@@ -1,0 +1,38 @@
+{
+  "Pattern" : [
+    {
+      "Event" : {
+        "Time" : 0.061,
+        "EventType" : "HapticContinuous",
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 0.212
+          },
+          {
+            "ParameterID" : "AttackTime",
+            "ParameterValue" : 0.115
+          },
+          {
+            "ParameterID" : "DecayTime",
+            "ParameterValue" : 0.14
+          },
+          {
+            "ParameterValue" : 0.12,
+            "ParameterID" : "ReleaseTime"
+          }
+        ],
+        "EventDuration" : 0.457,
+        "Name" : "Haptic Event 1"
+      }
+    }
+  ],
+  "Metadata" : {
+    "Project" : "My Project",
+    "Created" : "",
+    "Description" : "",
+    "Title" : "",
+    "Tags" : ""
+  },
+  "Version" : 1
+}

@@ -1,0 +1,398 @@
+{
+  "Pattern" : [
+    {
+      "Event" : {
+        "Time" : 0.002,
+        "Name" : "Sequenced Event 1",
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 0.837
+          },
+          {
+            "ParameterValue" : 0.056,
+            "ParameterID" : "HapticSharpness"
+          }
+        ],
+        "EventType" : "HapticTransient"
+      }
+    },
+    {
+      "Event" : {
+        "Name" : "Sequenced Event 4",
+        "Time" : 1.1,
+        "EventType" : "HapticTransient",
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 1
+          },
+          {
+            "ParameterID" : "HapticSharpness",
+            "ParameterValue" : 1
+          }
+        ]
+      }
+    },
+    {
+      "Event" : {
+        "Name" : "Sequenced Event 6",
+        "Time" : 5.1,
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 1
+          },
+          {
+            "ParameterID" : "HapticSharpness",
+            "ParameterValue" : 0.273
+          }
+        ],
+        "EventType" : "HapticTransient"
+      }
+    },
+    {
+      "Event" : {
+        "Time" : 8.1,
+        "Name" : "Sequenced Event 7",
+        "EventType" : "HapticTransient",
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 1
+          },
+          {
+            "ParameterID" : "HapticSharpness",
+            "ParameterValue" : 0.349
+          }
+        ]
+      }
+    },
+    {
+      "Event" : {
+        "Time" : 8.199999999999999,
+        "Name" : "Sequenced Event 8",
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 0.754
+          },
+          {
+            "ParameterID" : "HapticSharpness",
+            "ParameterValue" : 0.226
+          }
+        ],
+        "EventType" : "HapticTransient"
+      }
+    },
+    {
+      "Event" : {
+        "Time" : 6.547,
+        "EventType" : "HapticTransient",
+        "EventParameters" : [
+          {
+            "ParameterValue" : 0.9,
+            "ParameterID" : "HapticIntensity"
+          }
+        ],
+        "Name" : "Haptic Event 16"
+      }
+    },
+    {
+      "Event" : {
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 0.892
+          }
+        ],
+        "Time" : 6.655,
+        "Name" : "Haptic Event 17",
+        "EventType" : "HapticTransient"
+      }
+    },
+    {
+      "Event" : {
+        "EventType" : "HapticTransient",
+        "Time" : 6.789,
+        "Name" : "Haptic Event 18",
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 0.883
+          }
+        ]
+      }
+    },
+    {
+      "Event" : {
+        "EventType" : "HapticTransient",
+        "EventParameters" : [
+          {
+            "ParameterValue" : 0.977,
+            "ParameterID" : "HapticIntensity"
+          }
+        ],
+        "Time" : 7.013,
+        "Name" : "Haptic Event 19"
+      }
+    },
+    {
+      "Event" : {
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 0.8120000000000001
+          }
+        ],
+        "EventType" : "HapticTransient",
+        "Time" : 5.568,
+        "Name" : "Haptic Event 20"
+      }
+    },
+    {
+      "Event" : {
+        "Name" : "Haptic Event 21",
+        "EventType" : "HapticTransient",
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 1
+          }
+        ],
+        "Time" : 5.704
+      }
+    },
+    {
+      "Event" : {
+        "Name" : "Haptic Event 22",
+        "Time" : 5.876,
+        "EventParameters" : [
+          {
+            "ParameterValue" : 0.895,
+            "ParameterID" : "HapticIntensity"
+          }
+        ],
+        "EventType" : "HapticTransient"
+      }
+    },
+    {
+      "Event" : {
+        "EventType" : "HapticTransient",
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 0.898
+          }
+        ],
+        "Time" : 6.038,
+        "Name" : "Haptic Event 23"
+      }
+    },
+    {
+      "Event" : {
+        "Time" : 3.513,
+        "EventType" : "HapticTransient",
+        "Name" : "Haptic Event 19",
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 0.918
+          }
+        ]
+      }
+    },
+    {
+      "Event" : {
+        "Name" : "Haptic Event 20",
+        "Time" : 3.629,
+        "EventType" : "HapticTransient",
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 0.676
+          }
+        ]
+      }
+    },
+    {
+      "Event" : {
+        "EventDuration" : 0.885,
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 0.38
+          },
+          {
+            "ParameterValue" : 0.824,
+            "ParameterID" : "AttackTime"
+          },
+          {
+            "ParameterValue" : 0,
+            "ParameterID" : "DecayTime"
+          }
+        ],
+        "Time" : 4.038,
+        "EventType" : "HapticContinuous",
+        "Name" : "Haptic Event 20"
+      }
+    },
+    {
+      "Event" : {
+        "EventType" : "HapticTransient",
+        "Name" : "Haptic Event 21",
+        "Time" : 6.893,
+        "EventParameters" : [
+          {
+            "ParameterValue" : 0.909,
+            "ParameterID" : "HapticIntensity"
+          }
+        ]
+      }
+    },
+    {
+      "Event" : {
+        "Name" : "Haptic Event 22",
+        "Time" : 9.707000000000001,
+        "EventParameters" : [
+          {
+            "ParameterValue" : 1.104,
+            "ParameterID" : "HapticIntensity"
+          }
+        ],
+        "EventType" : "HapticTransient"
+      }
+    },
+    {
+      "Event" : {
+        "EventType" : "HapticTransient",
+        "EventParameters" : [
+          {
+            "ParameterValue" : 0.892,
+            "ParameterID" : "HapticIntensity"
+          }
+        ],
+        "Time" : 9.821,
+        "Name" : "Haptic Event 23"
+      }
+    },
+    {
+      "Event" : {
+        "EventType" : "HapticTransient",
+        "Name" : "Haptic Event 22",
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 0.6909999999999999
+          }
+        ],
+        "Time" : 9.037000000000001
+      }
+    },
+    {
+      "Event" : {
+        "Name" : "Haptic Event 23",
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 0.668
+          },
+          {
+            "ParameterID" : "AttackTime",
+            "ParameterValue" : 2.034
+          }
+        ],
+        "EventType" : "HapticContinuous",
+        "Time" : 1.428,
+        "EventDuration" : 2.015
+      }
+    },
+    {
+      "Event" : {
+        "Name" : "Haptic Event 24",
+        "Time" : 7.178,
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 1.07
+          }
+        ],
+        "EventType" : "HapticTransient"
+      }
+    },
+    {
+      "Event" : {
+        "EventType" : "HapticTransient",
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 1.156
+          }
+        ],
+        "Name" : "Haptic Event 25",
+        "Time" : 7.294
+      }
+    },
+    {
+      "Event" : {
+        "Name" : "Haptic Event 26",
+        "Time" : 7.419,
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 1.271
+          }
+        ],
+        "EventType" : "HapticTransient"
+      }
+    },
+    {
+      "Event" : {
+        "EventDuration" : 0.426,
+        "EventParameters" : [
+          {
+            "ParameterValue" : 0.302,
+            "ParameterID" : "HapticIntensity"
+          },
+          {
+            "ParameterID" : "DecayTime",
+            "ParameterValue" : 0.408
+          }
+        ],
+        "Time" : 3.987,
+        "EventType" : "HapticContinuous",
+        "Name" : "Haptic Event 27"
+      }
+    },
+    {
+      "Event" : {
+        "EventDuration" : 0.736,
+        "Time" : 0.227,
+        "Name" : "Haptic Event 26",
+        "EventType" : "HapticContinuous",
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 0.2
+          },
+          {
+            "ParameterID" : "AttackTime",
+            "ParameterValue" : 0.374
+          },
+          {
+            "ParameterID" : "ReleaseTime",
+            "ParameterValue" : 0.708
+          }
+        ]
+      }
+    }
+  ],
+  "Metadata" : {
+    "Description" : "",
+    "Tags" : "",
+    "Project" : "My Project",
+    "Created" : "",
+    "Title" : ""
+  },
+  "Version" : 1
+}

@@ -1,0 +1,43 @@
+{
+  "Pattern" : [
+    {
+      "Event" : {
+        "Name" : "Haptic Event 1",
+        "Time" : 0.038,
+        "EventType" : "HapticTransient",
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 0.673
+          }
+        ]
+      }
+    },
+    {
+      "Event" : {
+        "EventType" : "HapticContinuous",
+        "Name" : "Haptic Event 2",
+        "Time" : 0.001,
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 0.348
+          },
+          {
+            "ParameterValue" : 0.039,
+            "ParameterID" : "AttackTime"
+          }
+        ],
+        "EventDuration" : 0.038
+      }
+    }
+  ],
+  "Version" : 1,
+  "Metadata" : {
+    "Title" : "",
+    "Created" : "",
+    "Description" : "",
+    "Tags" : "",
+    "Project" : "My Project"
+  }
+}

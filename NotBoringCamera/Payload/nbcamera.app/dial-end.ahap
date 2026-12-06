@@ -1,0 +1,38 @@
+{
+  "Metadata" : {
+    "Created" : "",
+    "Description" : "",
+    "Project" : "My Project",
+    "Title" : "",
+    "Tags" : ""
+  },
+  "Pattern" : [
+    {
+      "Event" : {
+        "Name" : "Haptic Event 1",
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 0.396
+          }
+        ],
+        "Time" : 0.004,
+        "EventType" : "HapticTransient"
+      }
+    },
+    {
+      "Event" : {
+        "Name" : "Haptic Event 2",
+        "Time" : 0.074,
+        "EventType" : "HapticTransient",
+        "EventParameters" : [
+          {
+            "ParameterID" : "HapticIntensity",
+            "ParameterValue" : 0.872
+          }
+        ]
+      }
+    }
+  ],
+  "Version" : 1
+}
